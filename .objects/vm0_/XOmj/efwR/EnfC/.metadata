@@ -1,0 +1,14 @@
+﻿{
+  "Name": "New Event",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "EnfCnwrMaUacbb4_1rEBzw",
+  "Reference": "KX1RtbviR0ONGjZG3G-atg/EnfCnwrMaUacbb4_1rEBzw",
+  "ParentRef": "KX1RtbviR0ONGjZG3G-atg/efwRkNs-6kOhza9OnDvbPg",
+  "Created": "2025-09-28T17:13:29.5694321Z",
+  "Updated": "2025-09-28T17:13:29.5694321Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

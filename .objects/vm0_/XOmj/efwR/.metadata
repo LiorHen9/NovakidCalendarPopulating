@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome iCloud Calendar",
+  "Type": "Screen",
+  "Id": "efwRkNs-6kOhza9OnDvbPg",
+  "Reference": "KX1RtbviR0ONGjZG3G-atg/efwRkNs-6kOhza9OnDvbPg",
+  "ParentRef": "KX1RtbviR0ONGjZG3G-atg/XOmjI1FG-UiR3A4D8_O1fQ",
+  "Created": "2025-09-28T17:08:38.4765939Z",
+  "Updated": "2025-09-28T17:08:38.4765939Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

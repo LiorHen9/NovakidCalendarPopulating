@@ -1,0 +1,440 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Services.RuntimeAnalyze</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>UiPath.Shared.Activities.Business</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>System.Globalization</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>System.Security</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.ViewModels</AssemblyReference>
+      <AssemblyReference>System.Linq.Async.Queryable</AssemblyReference>
+      <AssemblyReference>System.Linq.Parallel</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>System.Linq.Queryable</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1532.0000000000002,5629.6" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="sd:DataTable" Default="[New System.Data.DataTable]" Name="ExtractDataTable" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome לוח הזמנים" sap:VirtualizedContainerService.HintSize="680,5440.8" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="b422e0f2-f8f8-401c-8d14-fad81e4d789e" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="646.4,5192" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="sd:DataTable" Name="dt_Months" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NExtractData AppendResults="False" ContinueOnError="True" DataTable="[dt_Months]" DisplayName="Extract Table Data 'Extract Table Data'" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='month'&gt;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&lt;ValidationErrorMessage /&gt;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&lt;Format xsi:type='TextColumnFormat' /&gt;&lt;/Column&gt;&lt;/Table&gt;" ExtractMetadata="&lt;extract&gt;&lt;column exact='1' name='Column0' attr='fulltext'&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='3' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='h5' idx='1' /&gt;&lt;/column&gt;&lt;/extract&gt;" sap:VirtualizedContainerService.HintSize="612.8,189.6" sap2010:WorkflowViewState.IdRef="NExtractData_2" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="b422e0f2-f8f8-401c-8d14-fad81e4d789e" Version="V4">
+              <uix:NExtractData.Target>
+                <uix:TargetAnchorable BrowserURL="https://school.novakidschool.com/parent/schedule?classes=upcoming" ContentHash="CPnnW25guEOHluCSefTy4A" DesignTimeRectangle="9, 117, 2541, 2679" DesignTimeScaleFactor="1.25" FullSelectorArgument="&lt;webctrl parentid='root' tag='DIV' /&gt;" Guid="d49afcab-f857-4216-bab3-0728561b8807" InformativeScreenshot="800f763138be2dfca929b3e338000291.png" Reference="KX1RtbviR0ONGjZG3G-atg/8LhVkLmS7kWhGfB2BB5ZLA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='לוח הזמנים' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" />
+              </uix:NExtractData.Target>
+            </uix:NExtractData>
+            <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[dt_Months]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="612.8,4940.8" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+              <ui:ForEachRow.Body>
+                <ActivityAction x:TypeArguments="sd:DataRow">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRow" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="579.2,4750.4" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                    <Sequence.Variables>
+                      <Variable x:TypeArguments="x:String" Name="str_MonthHebrew" />
+                      <Variable x:TypeArguments="scg:IEnumerable(ui:UiElement)" Name="list_UiCurrentMonthBlock" />
+                      <Variable x:TypeArguments="scg:IEnumerable(ui:UiElement)" Name="list_UiCurrentBlockChildren" />
+                      <Variable x:TypeArguments="x:Int32" Name="int_MonthNumber" />
+                      <Variable x:TypeArguments="x:Int32" Name="int_YearNumber" />
+                    </Sequence.Variables>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <ui:MultipleAssign DisplayName="Multiple Assign" sap:VirtualizedContainerService.HintSize="545.6,212" sap2010:WorkflowViewState.IdRef="MultipleAssign_1">
+                      <ui:MultipleAssign.AssignOperations>
+                        <scg:List x:TypeArguments="ui:AssignOperation" Capacity="4">
+                          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_1">
+                            <ui:AssignOperation.To>
+                              <OutArgument x:TypeArguments="x:String">[str_MonthHebrew]</OutArgument>
+                            </ui:AssignOperation.To>
+                            <ui:AssignOperation.Value>
+                              <InArgument x:TypeArguments="x:String">[CurrentRow("month").ToString]</InArgument>
+                            </ui:AssignOperation.Value>
+                          </ui:AssignOperation>
+                          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_2">
+                            <ui:AssignOperation.To>
+                              <OutArgument x:TypeArguments="x:Int32">[int_MonthNumber]</OutArgument>
+                            </ui:AssignOperation.To>
+                            <ui:AssignOperation.Value>
+                              <InArgument x:TypeArguments="x:Int32">[DateTime.ParseExact(str_MonthHebrew, "MMMM", New System.Globalization.CultureInfo("he-IL")).Month]</InArgument>
+                            </ui:AssignOperation.Value>
+                          </ui:AssignOperation>
+                          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_3">
+                            <ui:AssignOperation.To>
+                              <OutArgument x:TypeArguments="x:Int32">[int_YearNumber]</OutArgument>
+                            </ui:AssignOperation.To>
+                            <ui:AssignOperation.Value>
+                              <InArgument x:TypeArguments="x:Int32">[If(int_MonthNumber &gt;= Datetime.Now.Month, Datetime.Now.Year, Datetime.Now.Year + 1)]</InArgument>
+                            </ui:AssignOperation.Value>
+                          </ui:AssignOperation>
+                        </scg:List>
+                      </ui:MultipleAssign.AssignOperations>
+                    </ui:MultipleAssign>
+                    <ui:FindChildren Children="[list_UiCurrentMonthBlock]" DisplayName="Find Children" Filter="[String.Format(&quot;&lt;webctrl parentid='root' tag='DIV' visibleinnertext='{0}*' class='MuiBox-root app-rtl-0 e1de0imv0' /&gt;&quot;,str_MonthHebrew)]" sap:VirtualizedContainerService.HintSize="545.6,118.4" sap2010:WorkflowViewState.IdRef="FindChildren_2" Scope="FIND_DESCENDANTS">
+                      <ui:FindChildren.Target>
+                        <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="c2182409-2423-4a6e-a940-308127aa9b66">
+                          <ui:Target.TimeoutMS>
+                            <InArgument x:TypeArguments="x:Int32" />
+                          </ui:Target.TimeoutMS>
+                          <ui:Target.WaitForReady>
+                            <InArgument x:TypeArguments="ui:WaitForReady" />
+                          </ui:Target.WaitForReady>
+                        </ui:Target>
+                      </ui:FindChildren.Target>
+                    </ui:FindChildren>
+                    <ui:FindChildren Children="[list_UiCurrentBlockChildren]" DisplayName="Find Children" Filter="&lt;webctrl parentid='root' tag='DIV' class='MuiBox-root app-rtl-k008qs e1de0imv0' /&gt;" sap:VirtualizedContainerService.HintSize="545.6,118.4" sap2010:WorkflowViewState.IdRef="FindChildren_3" Scope="FIND_DESCENDANTS">
+                      <ui:FindChildren.Target>
+                        <ui:Target ClippingRegion="{x:Null}" Selector="{x:Null}" Element="[list_UiCurrentMonthBlock(0)]" Id="c2182409-2423-4a6e-a940-308127aa9b66">
+                          <ui:Target.TimeoutMS>
+                            <InArgument x:TypeArguments="x:Int32" />
+                          </ui:Target.TimeoutMS>
+                          <ui:Target.WaitForReady>
+                            <InArgument x:TypeArguments="ui:WaitForReady" />
+                          </ui:Target.WaitForReady>
+                        </ui:Target>
+                      </ui:FindChildren.Target>
+                    </ui:FindChildren>
+                    <ui:ForEach x:TypeArguments="ui:UiElement" CurrentIndex="{x:Null}" DisplayName="For Each currentUiElement" sap:VirtualizedContainerService.HintSize="545.6,4074.4" sap2010:WorkflowViewState.IdRef="ForEach`1_1" Values="[list_UiCurrentBlockChildren]">
+                      <ui:ForEach.Body>
+                        <ActivityAction x:TypeArguments="ui:UiElement">
+                          <ActivityAction.Argument>
+                            <DelegateInArgument x:TypeArguments="ui:UiElement" Name="currentUiElement" />
+                          </ActivityAction.Argument>
+                          <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="512,3928" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                            <Sequence.Variables>
+                              <Variable x:TypeArguments="scg:IEnumerable(ui:UiElement)" Name="list_UiCurrentEventElements" />
+                              <Variable x:TypeArguments="x:Int32" Name="int_Day" />
+                              <Variable x:TypeArguments="x:String" Name="str_From" />
+                              <Variable x:TypeArguments="x:String" Name="str_To" />
+                            </Sequence.Variables>
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <ui:FindChildren Children="[list_UiCurrentEventElements]" DisplayName="Find Children" Filter="&lt;webctrl /&gt;" sap:VirtualizedContainerService.HintSize="478.4,118.4" sap2010:WorkflowViewState.IdRef="FindChildren_4" Scope="FIND_DESCENDANTS">
+                              <ui:FindChildren.Target>
+                                <ui:Target ClippingRegion="{x:Null}" Selector="{x:Null}" Element="[currentUiElement]" Id="c2182409-2423-4a6e-a940-308127aa9b66">
+                                  <ui:Target.TimeoutMS>
+                                    <InArgument x:TypeArguments="x:Int32" />
+                                  </ui:Target.TimeoutMS>
+                                  <ui:Target.WaitForReady>
+                                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                                  </ui:Target.WaitForReady>
+                                </ui:Target>
+                              </ui:FindChildren.Target>
+                            </ui:FindChildren>
+                            <ui:MultipleAssign DisplayName="Multiple Assign" sap:VirtualizedContainerService.HintSize="478.4,212" sap2010:WorkflowViewState.IdRef="MultipleAssign_2">
+                              <ui:MultipleAssign.AssignOperations>
+                                <scg:List x:TypeArguments="ui:AssignOperation" Capacity="4">
+                                  <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_4">
+                                    <ui:AssignOperation.To>
+                                      <OutArgument x:TypeArguments="x:Int32">[int_Day]</OutArgument>
+                                    </ui:AssignOperation.To>
+                                    <ui:AssignOperation.Value>
+                                      <InArgument x:TypeArguments="x:Int32">[CInt(list_UiCurrentEventElements(3).Get("Text"))]</InArgument>
+                                    </ui:AssignOperation.Value>
+                                  </ui:AssignOperation>
+                                  <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_5">
+                                    <ui:AssignOperation.To>
+                                      <OutArgument x:TypeArguments="x:String">[str_From]</OutArgument>
+                                    </ui:AssignOperation.To>
+                                    <ui:AssignOperation.Value>
+                                      <InArgument x:TypeArguments="x:String">[list_UiCurrentEventElements(13).Get("Text").ToString.Split("-"c)(0).Trim]</InArgument>
+                                    </ui:AssignOperation.Value>
+                                  </ui:AssignOperation>
+                                  <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_6">
+                                    <ui:AssignOperation.To>
+                                      <OutArgument x:TypeArguments="x:String">[str_To]</OutArgument>
+                                    </ui:AssignOperation.To>
+                                    <ui:AssignOperation.Value>
+                                      <InArgument x:TypeArguments="x:String">[list_UiCurrentEventElements(13).Get("Text").ToString.Split("-"c)(1).Trim]</InArgument>
+                                    </ui:AssignOperation.Value>
+                                  </ui:AssignOperation>
+                                </scg:List>
+                              </ui:MultipleAssign.AssignOperations>
+                            </ui:MultipleAssign>
+                            <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="Chrome iCloud Calendar" sap:VirtualizedContainerService.HintSize="478.4,3537.6" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" InteractionMode="DebuggerApi" OpenMode="Never" ScopeGuid="683a80b9-c352-478c-8260-0570b41b5be8" Version="V2">
+                              <uix:NApplicationCard.Body>
+                                <ActivityAction x:TypeArguments="x:Object">
+                                  <ActivityAction.Argument>
+                                    <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                                  </ActivityAction.Argument>
+                                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="416,3297.6" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'SVG'" sap:VirtualizedContainerService.HintSize="382.4,225.6" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="683a80b9-c352-478c-8260-0570b41b5be8" Version="V4">
+                                      <uix:NClick.Target>
+                                        <uix:TargetAnchorable BrowserURL="icloud.com/calendar" DesignTimeRectangle="2530, 188, 18, 18" DesignTimeScaleFactor="1.25" ElementType="Icon" FullSelectorArgument="&lt;webctrl tag='IFRAME' class='child-application fade-in' /&gt;&lt;webctrl tag='svg' parentclass='push primary icon create-event-button icloud-mouse' /&gt;" Guid="b85ca490-ef63-4673-a262-fc7761382a9d" ImageBase64="" InformativeScreenshot="a52ac345eee6287b356369b8de02b571.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='iCloud Calendar' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" />
+                                      </uix:NClick.Target>
+                                      <uix:NClick.VerifyOptions>
+                                        <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                          <uix:VerifyExecutionOptions.Retry>
+                                            <InArgument x:TypeArguments="x:Boolean" />
+                                          </uix:VerifyExecutionOptions.Retry>
+                                          <uix:VerifyExecutionOptions.Timeout>
+                                            <InArgument x:TypeArguments="x:Double" />
+                                          </uix:VerifyExecutionOptions.Timeout>
+                                        </uix:VerifyExecutionOptions>
+                                      </uix:NClick.VerifyOptions>
+                                    </uix:NClick>
+                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="None" DisplayName="Type Into 'New Event(1)'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="382.4,286.4" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="683a80b9-c352-478c-8260-0570b41b5be8" Text="אריאל Novakid" Version="V4">
+                                      <uix:NTypeInto.Target>
+                                        <uix:TargetAnchorable BrowserURL="icloud.com/calendar" ContentHash="xr_ejHZh00WP5DDkf1cedA" DesignTimeRectangle="2110, 303, 429, 45" DesignTimeScaleFactor="1.25" ElementType="InputBox" FullSelectorArgument="&lt;webctrl tag='IFRAME' class='child-application fade-in' /&gt;&lt;webctrl tag='INPUT' type='text' parentid='event-inspector' placeholder='Title' /&gt;" Guid="ee49e349-6cfa-4fef-8008-2935a0bc3eb9" ImageBase64="" InformativeScreenshot="eec9c05178a79d12038ff2a2681e06c8.png" Reference="KX1RtbviR0ONGjZG3G-atg/ZuzAx-LugkeXLxcAICusxA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='iCloud Calendar' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" />
+                                      </uix:NTypeInto.Target>
+                                      <uix:NTypeInto.VerifyOptions>
+                                        <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                                          <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                            <InArgument x:TypeArguments="x:Boolean" />
+                                          </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                          <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                            <InArgument x:TypeArguments="x:Double" />
+                                          </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                        </uix:VerifyExecutionTypeIntoOptions>
+                                      </uix:NTypeInto.VerifyOptions>
+                                    </uix:NTypeInto>
+                                    <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DelayBetweenShortcuts="0.1" DisplayName="Keyboard Shortcuts" sap:VirtualizedContainerService.HintSize="382.4,246.4" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_1" Shortcuts="[d(hk)][k(Tab)][u(hk)][d(hk)][k(Tab)][u(hk)][d(hk)][k(Tab)][u(hk)][d(hk)][k(tab)][u(hk)]" Version="V4">
+                                      <uix:NKeyboardShortcuts.VerifyOptions>
+                                        <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                          <uix:VerifyExecutionOptions.Retry>
+                                            <InArgument x:TypeArguments="x:Boolean" />
+                                          </uix:VerifyExecutionOptions.Retry>
+                                          <uix:VerifyExecutionOptions.Timeout>
+                                            <InArgument x:TypeArguments="x:Double" />
+                                          </uix:VerifyExecutionOptions.Timeout>
+                                        </uix:VerifyExecutionOptions>
+                                      </uix:NKeyboardShortcuts.VerifyOptions>
+                                    </uix:NKeyboardShortcuts>
+                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="None" DisplayName="Type Into '09282025'" EmptyFieldMode="None" sap:VirtualizedContainerService.HintSize="382.4,256.8" sap2010:WorkflowViewState.IdRef="NTypeInto_2" ScopeIdentifier="683a80b9-c352-478c-8260-0570b41b5be8" Text="[int_MonthNumber.ToString(&quot;00&quot;)+int_Day.ToString(&quot;00&quot;)+int_YearNumber.ToString]" Version="V4" />
+                                    <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DelayBetweenShortcuts="0.1" DisplayName="Keyboard Shortcuts" sap:VirtualizedContainerService.HintSize="382.4,246.4" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_2" Shortcuts="[d(hk)][k(Tab)][u(hk)]" Version="V4">
+                                      <uix:NKeyboardShortcuts.VerifyOptions>
+                                        <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                          <uix:VerifyExecutionOptions.Retry>
+                                            <InArgument x:TypeArguments="x:Boolean" />
+                                          </uix:VerifyExecutionOptions.Retry>
+                                          <uix:VerifyExecutionOptions.Timeout>
+                                            <InArgument x:TypeArguments="x:Double" />
+                                          </uix:VerifyExecutionOptions.Timeout>
+                                        </uix:VerifyExecutionOptions>
+                                      </uix:NKeyboardShortcuts.VerifyOptions>
+                                    </uix:NKeyboardShortcuts>
+                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="None" DisplayName="Type Into '09282025'" EmptyFieldMode="None" sap:VirtualizedContainerService.HintSize="382.4,256.8" sap2010:WorkflowViewState.IdRef="NTypeInto_3" ScopeIdentifier="683a80b9-c352-478c-8260-0570b41b5be8" Text="[str_From.Replace(&quot;:&quot;,&quot;&quot;)]" Version="V4" />
+                                    <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DelayBetweenShortcuts="0.1" DisplayName="Keyboard Shortcuts" sap:VirtualizedContainerService.HintSize="382.4,246.4" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_3" Shortcuts="[d(hk)][k(Tab)][u(hk)][d(hk)][k(tab)][u(hk)]" Version="V4">
+                                      <uix:NKeyboardShortcuts.VerifyOptions>
+                                        <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                          <uix:VerifyExecutionOptions.Retry>
+                                            <InArgument x:TypeArguments="x:Boolean" />
+                                          </uix:VerifyExecutionOptions.Retry>
+                                          <uix:VerifyExecutionOptions.Timeout>
+                                            <InArgument x:TypeArguments="x:Double" />
+                                          </uix:VerifyExecutionOptions.Timeout>
+                                        </uix:VerifyExecutionOptions>
+                                      </uix:NKeyboardShortcuts.VerifyOptions>
+                                    </uix:NKeyboardShortcuts>
+                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="None" DisplayName="Type Into '09282025'" EmptyFieldMode="None" sap:VirtualizedContainerService.HintSize="382.4,256.8" sap2010:WorkflowViewState.IdRef="NTypeInto_4" ScopeIdentifier="683a80b9-c352-478c-8260-0570b41b5be8" Text="[int_MonthNumber.ToString(&quot;00&quot;)+int_Day.ToString(&quot;00&quot;)+int_YearNumber.ToString]" Version="V4" />
+                                    <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DelayBetweenShortcuts="0.1" DisplayName="Keyboard Shortcuts" sap:VirtualizedContainerService.HintSize="382.4,246.4" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_4" Shortcuts="[d(hk)][k(Tab)][u(hk)]" Version="V4">
+                                      <uix:NKeyboardShortcuts.VerifyOptions>
+                                        <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                          <uix:VerifyExecutionOptions.Retry>
+                                            <InArgument x:TypeArguments="x:Boolean" />
+                                          </uix:VerifyExecutionOptions.Retry>
+                                          <uix:VerifyExecutionOptions.Timeout>
+                                            <InArgument x:TypeArguments="x:Double" />
+                                          </uix:VerifyExecutionOptions.Timeout>
+                                        </uix:VerifyExecutionOptions>
+                                      </uix:NKeyboardShortcuts.VerifyOptions>
+                                    </uix:NKeyboardShortcuts>
+                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="None" DisplayName="Type Into '09282025'" EmptyFieldMode="None" sap:VirtualizedContainerService.HintSize="382.4,256.8" sap2010:WorkflowViewState.IdRef="NTypeInto_5" ScopeIdentifier="683a80b9-c352-478c-8260-0570b41b5be8" Text="[str_To.Replace(&quot;:&quot;,&quot;&quot;)]" Version="V4" />
+                                    <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DelayBetweenShortcuts="0.1" DisplayName="Keyboard Shortcuts" sap:VirtualizedContainerService.HintSize="382.4,246.4" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_5" Shortcuts="[d(hk)][k(Tab)][u(hk)][d(hk)][k(Tab)][u(hk)][d(hk)][k(tab)][u(hk)]" Version="V4">
+                                      <uix:NKeyboardShortcuts.VerifyOptions>
+                                        <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                          <uix:VerifyExecutionOptions.Retry>
+                                            <InArgument x:TypeArguments="x:Boolean" />
+                                          </uix:VerifyExecutionOptions.Retry>
+                                          <uix:VerifyExecutionOptions.Timeout>
+                                            <InArgument x:TypeArguments="x:Double" />
+                                          </uix:VerifyExecutionOptions.Timeout>
+                                        </uix:VerifyExecutionOptions>
+                                      </uix:NKeyboardShortcuts.VerifyOptions>
+                                    </uix:NKeyboardShortcuts>
+                                    <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DelayBetweenShortcuts="0.1" DisplayName="Keyboard Shortcuts" sap:VirtualizedContainerService.HintSize="382.4,246.4" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_6" Shortcuts="[d(hk)][k(Down)][u(hk)][d(hk)][k(Down)][u(hk)][d(hk)][k(Down)][u(hk)][d(hk)][k(enter)][u(hk)]" Version="V4">
+                                      <uix:NKeyboardShortcuts.VerifyOptions>
+                                        <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                          <uix:VerifyExecutionOptions.Retry>
+                                            <InArgument x:TypeArguments="x:Boolean" />
+                                          </uix:VerifyExecutionOptions.Retry>
+                                          <uix:VerifyExecutionOptions.Timeout>
+                                            <InArgument x:TypeArguments="x:Double" />
+                                          </uix:VerifyExecutionOptions.Timeout>
+                                        </uix:VerifyExecutionOptions>
+                                      </uix:NKeyboardShortcuts.VerifyOptions>
+                                    </uix:NKeyboardShortcuts>
+                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Add'" sap:VirtualizedContainerService.HintSize="382.4,218.4" sap2010:WorkflowViewState.IdRef="NClick_2" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="683a80b9-c352-478c-8260-0570b41b5be8" Version="V4">
+                                      <uix:NClick.Target>
+                                        <uix:TargetAnchorable BrowserURL="icloud.com/calendar" ContentHash="JieYHRxYMUa8ufFwRtAung" DesignTimeRectangle="2335, 943, 204, 37" DesignTimeScaleFactor="1.25" FullSelectorArgument="&lt;webctrl tag='IFRAME' class='child-application fade-in' /&gt;&lt;webctrl parentid='event-inspector' tag='UI-BUTTON' aaname='Add' /&gt;" Guid="02b844c1-263f-4872-8f7d-6492ff5a37f9" ImageBase64="" InformativeScreenshot="ca152c899242ee31cd7822a352fe05bd.png" Reference="KX1RtbviR0ONGjZG3G-atg/BRh68Y2BwkCNpa4Xpst0Eg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='iCloud Calendar' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" />
+                                      </uix:NClick.Target>
+                                      <uix:NClick.VerifyOptions>
+                                        <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                          <uix:VerifyExecutionOptions.Retry>
+                                            <InArgument x:TypeArguments="x:Boolean" />
+                                          </uix:VerifyExecutionOptions.Retry>
+                                          <uix:VerifyExecutionOptions.Timeout>
+                                            <InArgument x:TypeArguments="x:Double" />
+                                          </uix:VerifyExecutionOptions.Timeout>
+                                        </uix:VerifyExecutionOptions>
+                                      </uix:NClick.VerifyOptions>
+                                    </uix:NClick>
+                                  </Sequence>
+                                </ActivityAction>
+                              </uix:NApplicationCard.Body>
+                              <uix:NApplicationCard.TargetApp>
+                                <uix:TargetApp Area="2551, -9, 2578, 1398" BrowserType="Chrome" ContentHash="SACQJqXc70S3S4j8YLq44Q" IconBase64="iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAQvSURBVHhe5ZpNqFVVFMe1tA/J9CUZCEmBRRM/giZNHBSCNcqKiCZRIfQFfkQIUuKk+iFIDZImRQjOnJhBRYkSFNgoggY1SXRgH5QDCbOgnqzHvnDff627fMG5ex84D35w+bP3W/+17j3n7LP2XjQ7O7toyDhhaDhhaDhhaDhhaDhhaDghA6jJTcCjwNvAq8DiYEyI+s5wQoYGmhLXAzuAH4HZgn1eGowNUd8ZTsjQQFPgXuDrscRHfBqMnYj6znBChgbqmAeA34PkjXeC8RNR3xlOyNBAHXIX8EuQ+IhtwZyJqO8MJ2RooI64Fvg8SHrET+WGqPMmor4znJChgTrisSDpcXYGc1LUd4YTMjRQR3wRJD3iG2BZMCdFfWc4IUMDdcAdwF9B4sY54J5gzlVR3xlOyNBAHfB4kLhh1/3GYPyCUN8ZTsjQQB3wvCT+H3AUuDMYu2DUd4YTMjRQBzwFnAdOA4fKWkDH/G/Ud4YTMjTQBFYCDwIvAvuBvSXRdcFYW94uL4/Ccd3WBc8CbwHvF+zzC8CGYPw81HeGEzI0kLAJeK98o3pNG5eAEyWJ24L5q0rS9lSwsTp/xN9lufwMcF3wf5zvDCdkaKCCPaYOJHfziF+BD8s9wLDP2UpwElaI+9ST+s5wQoYGAtYCpwJjNfkDeLhFAW4Fvg0MteAisKVmAewm9FFgpCVv1izA9sBAS/YA19QqgD3mzgQmWvGKXJrOd4YTMkoAe4ypiVaEjRL1neGEjNKYPBkYacEPk/oE6jvDCRnA7VdZpNTE7kMu+WkX4InASAtsIXWLJl6jALauVzMtOKZJ1yqAvbGpmRbYn0u8RgE+CMy0wDZOXOI1CmCvpWqmBS9r0rUK0JdfgPUGXOI1CtCXe4C9h7jEaxTgtcBMC+wVeLUmXqMATwdmWrFLE69RgPuBfwMzLThbehJVC3Az8HNgphVHNPlpF8D4ODDSkoO1C7A7MNEaW59YV7lKAdYD/wQmWvN9eVmbUd8ZTsgoBehTT0D5E3hIfWc4IWPsOnsuCN4HbF9xhfrOcELGWAFW9KwvOGKuNa6+M5yQIXfbvvQGRtgG69yeofrOcEKGFKBv3WE7VDnnTX1nOCFDCmD0ZX/ANlSr7QuMswT4MjBUE9uUnbdBqr4znJARFMCwoyz2+FFjtbAzCPM8qe8MJ2RooDFeCozV4CvgRvWjvjOckKGBBNvjV4PT5Dfg7sCH853hhAwNJNguTXbmr0vslMjWwEPTAhgzwCeBYcUen/Yqu6+sKq25Yft83y2g32AHqu10qcbuRQEMO+//BnBBjNuW2nHgyXIwSucZduZnc3m705Pjl4HPypF6nTcP9Z3hhAwNlGCPx0dKE9W+6XdL4hP7eMIN5Sf+OnC4/B9rx60JxjrUd4YThoYThoYThoYThoYThoYThoYThsYVypw7X47qYjUAAAAASUVORK5CYII=" InformativeScreenshot="2221c55e11e322d19fd387f13ec3665c.jpg" Reference="KX1RtbviR0ONGjZG3G-atg/efwRkNs-6kOhza9OnDvbPg" Selector="&lt;html app='chrome.exe' title='iCloud Calendar' /&gt;" Title="iCloud Calendar" Url="https://www.icloud.com/calendar/" Version="V1" />
+                              </uix:NApplicationCard.TargetApp>
+                            </uix:NApplicationCard>
+                          </Sequence>
+                        </ActivityAction>
+                      </ui:ForEach.Body>
+                    </ui:ForEach>
+                    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="545.6,167.2" sap2010:WorkflowViewState.IdRef="LogMessage_2" Message="[&quot;&quot;]" />
+                  </Sequence>
+                </ActivityAction>
+              </ui:ForEachRow.Body>
+            </ui:ForEachRow>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-9, -9, 2578, 1398" BrowserType="Chrome" ContentHash="PsEGqFVQjUqvcUHuNBSpmA" IconBase64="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" InformativeScreenshot="b4340fb81092088450b3068f75347e29.jpg" Reference="KX1RtbviR0ONGjZG3G-atg/S_Dz1qnlb0KbSLm-_R5rZg" Selector="&lt;html app='chrome.exe' title='לוח הזמנים' /&gt;" Title="לוח הזמנים" Url="https://school.novakidschool.com/parent/schedule?classes=upcoming" Version="V1" />
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="680,165.6" sap2010:WorkflowViewState.IdRef="LogMessage_1" Message="[&quot;&quot;]" />
+  </Sequence>
+</Activity>

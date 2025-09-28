@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome לוח הזמנים",
+  "Type": "Screen",
+  "Id": "S_Dz1qnlb0KbSLm-_R5rZg",
+  "Reference": "KX1RtbviR0ONGjZG3G-atg/S_Dz1qnlb0KbSLm-_R5rZg",
+  "ParentRef": "KX1RtbviR0ONGjZG3G-atg/MP7CjJcMwk-2UAH0AsC6Kw",
+  "Created": "2025-09-28T16:06:04.6133178Z",
+  "Updated": "2025-09-28T16:06:04.6133178Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

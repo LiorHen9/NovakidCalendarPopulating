@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="PfGi9rNm3kCRlML7iVDVfA" Reference="KX1RtbviR0ONGjZG3G-atg/AD_9DchzB02LXJ_r4u2J1Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="icloud.com/calendar" DesignTimeRectangle="2268, 562, 115, 37" DesignTimeScaleFactor="1.25" FullSelectorArgument="&lt;webctrl tag='IFRAME' class='child-application fade-in' /&gt;&lt;webctrl parentid='event-inspector' tag='DIV' parentclass='date-time-picker' idx='1' /&gt;" Guid="192c0601-8310-4bed-a876-77ba6105ba3d" ScopeSelectorArgument="&lt;html app='chrome.exe' title='iCloud Calendar' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="0695e062af017bd4ef95c53fdca3c8fc.png" xmlns="">0b7Ftmtszp0O4EKjHqsfCIA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">SetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
